@@ -1,0 +1,23 @@
+.hero{
+    padding: 10px 25px;
+    top: 30%;
+    margin-left: 20px;
+    margin-top: 25px;
+    background-image: url(https://media.istockphoto.com/id/1411211105/photo/carton-world-map-global-logistics-shipping-and-worldwide-delivery-business-3d-illustration.webp?a=1&b=1&s=612x612&w=0&k=20&c=8d_2mutkzk_FnbSH8OQPrpewCGafTTRqy9l8w-PLV7k=);
+    background-position: center;
+    background-repeat: no-repeat;
+    flex-direction: column;
+    flex-wrap: wrap;
+    background-size: cover;
+    height: 70vh;
+}
+.hero h1{
+    color: white;
+    font-size: 70px;
+    margin-top: 15px;
+}
+.hero p{
+    font-size: 1.3rem;
+    color: rgb(212, 212, 200);
+    margin-top: 17px;
+}
